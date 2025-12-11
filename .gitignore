@@ -1,0 +1,12 @@
+# Ignorar logs y temporales de SymmetricDS
+**/logs/
+**/tmp/
+*.log
+
+# Ignorar archivos comprimidos
+*.zip
+*.tar.gz
+
+# Ignorar archivos del sistema operativo
+.DS_Store
+Thumbs.db
